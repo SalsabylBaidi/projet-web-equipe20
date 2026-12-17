@@ -1,0 +1,187 @@
+:root {
+  --couleur-principale: #4a238c;
+  --couleur-foncee: #241159;
+  --couleur-claire: #f4f0ff;
+  --couleur-texte: #1f1b38;
+  --couleur-blanc: #ffffff;
+  --police: Arial, sans-serif;
+}  
+/* blasa  fiha les variables l general */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--police); 
+  /* lehnee ki namlou var besh tayeel lel root w tekhou men andha l priority taa l police */
+  background-color: var(--couleur-claire);
+  color: var(--couleur-texte);
+  line-height: 1.5;
+  /*  besh tkhalii espace bin les lines */
+}
+
+/* Header et menu */
+header {
+  position: sticky;
+  top: 0;
+  /*  les liens yokaadou fixed fi blassethoum */
+  z-index: 100;
+  /* heya li tetlhee bl positionement taa l liens tnajeem thot 100 wella ay adad */
+  background-color: var(--couleur-blanc);
+  padding: 15px 30px;
+  display: flex;
+  /* y7ot les éléments bjanb ba3dhhom */
+  justify-content: space-between;
+
+  /* yeb3ed les éléments bch l'awwel yelsa9
+   aala l ysar w l ekher yelsa9 aala limin, w l'espace li fi west'hom yet9assem binethom. */
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--couleur-principale);
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--couleur-texte);
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+nav a:hover,
+nav a:focus,
+nav a.active {
+  background-color: var(--couleur-claire);
+  color: var(--couleur-principale);
+}
+
+/* Bannière principale */
+.top {
+  background-image: linear-gradient(120deg, var(--couleur-foncee), var(--couleur-principale));
+  color: var(--couleur-blanc);
+  padding: 70px 30px;
+}
+
+.top h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.top h1::after {
+  content: " ★";
+  color: #f5c518;
+}
+
+.top p {
+  font-size: 18px;
+  margin-bottom: 14px;
+  max-width: 650px;
+}
+
+.bouton {
+  display: inline-block;
+  text-decoration: none;
+  background-color: var(--couleur-blanc);
+  color: var(--couleur-principale);
+  font-weight: bold;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.bouton:hover,
+.bouton:focus {
+  background-color: #e6ddff;
+}
+
+.boutonsec {
+  display: inline-block;
+  color: var(--couleur-blanc);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 16px;
+  border: 1px solid var(--couleur-blanc);
+  border-radius: 8px;
+  margin-left: 10px;
+  margin-top: 8px;
+}
+
+.boutonsec:hover,
+.boutonsec:focus {
+  background-color: var(--couleur-foncee);
+}
+
+/* sectionchiffres */
+.sectionchiffres{
+  padding: 40px 30px;
+}
+
+.sectionchiffres h2,
+.infos h2 {
+  font-size: 26px;
+  color: var(--couleur-foncee);
+  margin-bottom: 20px;
+}
+
+.grille-cartes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.carte {
+  background-color: var(--couleur-blanc);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #dfd6fc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.carte h3 {
+  font-size: 28px;
+  color: var(--couleur-principale);
+  margin-bottom: 8px;
+}
+
+/* Bloc info */
+.infos {
+  background-color: var(--couleur-blanc);
+  margin: 0 30px 40px;
+  padding: 20px;
+  border-left: 5px solid var(--couleur-principale);
+  border-radius: 8px;
+}
+
+.infos a {
+  color: var(--couleur-principale);
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background-color: var(--couleur-foncee);
+  color: var(--couleur-blanc);
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: #dcd3ff;
+}
