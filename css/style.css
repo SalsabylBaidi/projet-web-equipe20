@@ -18,7 +18,7 @@ body {
     color: #21164c;
 }
 
-/* NAVBAR */
+/* --------------------------------------------------------------NAVBAR--------------------------------------------------------------------------------------------- */
 header {
     background: white;
     padding: 15px 5%;
@@ -68,31 +68,43 @@ nav a.active {
     text-decoration: none;
 }
 /*--------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-------------------------------------------------------------------Footer---------------------------------------------------------------- */
+footer {
+    background-color: var(--couleur-foncee);
+    color: var(--couleur-blanc);
+    text-align: center;
+    padding: 20px;
+}
 
-  /* Bannière principale */
-  .top {
+footer a {
+    color: #dcd3ff;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------page index ------------------------------------------------------------*/
+/* Bannière principale */
+.top {
     background-image: linear-gradient(120deg, var(--couleur-foncee), var(--couleur-principale));
     color: var(--couleur-blanc);
     padding: 70px 30px;
-  }
-  
-  .top h1 {
+}
+
+.top h1 {
     font-size: 40px;
     margin-bottom: 10px;
-  }
-  
-  .top h1::after {
+}
+
+.top h1::after {
     content: " ★";
     color: #f5c518;
-  }
-  
-  .top p {
+}
+
+.top p {
     font-size: 18px;
     margin-bottom: 14px;
     max-width: 650px;
-  }
-  
-  .bouton {
+}
+
+.bouton {
     display: inline-block;
     text-decoration: none;
     background-color: var(--couleur-blanc);
@@ -103,14 +115,14 @@ nav a.active {
     border: none;
     cursor: pointer;
     margin-top: 8px;
-  }
-  
-  .bouton:hover,
-  .bouton:focus {
+}
+
+.bouton:hover,
+.bouton:focus {
     background-color: #e6ddff;
-  }
-  
-  .boutonsec {
+}
+
+.boutonsec {
     display: inline-block;
     color: var(--couleur-blanc);
     text-decoration: none;
@@ -120,90 +132,71 @@ nav a.active {
     border-radius: 8px;
     margin-left: 10px;
     margin-top: 8px;
-  }
-  
-  .boutonsec:hover,
-  .boutonsec:focus {
+}
+
+.boutonsec:hover,
+.boutonsec:focus {
     background-color: var(--couleur-foncee);
-  }
-  
+}
+
   /* sectionchiffres */
-  .sectionchiffres{
+.sectionchiffres{
     padding: 40px 30px;
-  }
-  
-  .sectionchiffres h2,
-  .infos h2 {
+}
+.sectionchiffres h2,
+.infos h2 {
     font-size: 26px;
     color: var(--couleur-foncee);
     margin-bottom: 20px;
-  }
-  
-  .grille-cartes {
+}
+
+.grille-cartes {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-  }
-  
-  .carte {
+}
+
+.carte {
     background-color: var(--couleur-blanc);
     padding: 20px;
     border-radius: 10px;
     border: 1px solid #dfd6fc;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-  }
-  
-  .carte h3 {
+}
+
+.carte h3 {
     font-size: 28px;
     color: var(--couleur-principale);
     margin-bottom: 8px;
-  }
-  
+}
+
   /* Bloc info */
-  .infos {
+.infos {
     background-color: var(--couleur-blanc);
     margin: 0 30px 40px;
     padding: 20px;
     border-left: 5px solid var(--couleur-principale);
     border-radius: 8px;
-  }
-  
-  .infos a {
-    color: var(--couleur-principale);
-    font-weight: bold;
-  }
-  
-  /* Footer */
-  footer {
-    background-color: var(--couleur-foncee);
-    color: var(--couleur-blanc);
-    text-align: center;
-    padding: 20px;
-  }
-  
-  footer a {
-    color: #dcd3ff;
-  }
-#decouverte {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
 }
 
+.infos a {
+    color: var(--couleur-principale);
+    font-weight: bold;
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-------------------------------------------------------------decouverte(gellerie)------------------------------------------------------------------*/
 html, body {
     width: 100%;
     height: 100%;
 }
-
+/*image background*/
 .hero2 {
     width: 100%;
     min-height: 100vh;
-
-    background-image: url("../images/fin2.png");
+    background-image: url("../images/decouverte.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     display: flex;
     align-items: center;
     justify-content: center;
@@ -232,6 +225,7 @@ html, body {
     text-decoration: none;
     font-weight: bold;
 }
+/*--------------------------------------------------------------------------------------------------------------------------------------------------------*/
 /*--------------------------------------------------------------------------- page a propos---------------------------------------------------------------*/
 /* MAIN (page à propos) */
 .container {
@@ -373,8 +367,8 @@ html, body {
     color: #7544cf;
     font-size: 25px;
 }
-
-/* RESPONSIVE : Adaptation aux téléphones*/
+/*---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/* RESPONSIVE : Adaptation aux téléphones (a propos)*/
 @media (max-width: 768px) {/*permet de modifier le design lorsque la largeur de l'écran est inférieure <= à 768 px*/
     header {
         flex-direction: column;
