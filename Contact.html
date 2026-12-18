@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+        <div class="logo">
+            <!--affiche l'icone du chapeau universitaire-->
+            <i class="fas fa-graduation-cap"></i>
+            CampusHub
+        </div>
+
+        <nav>
+            <a href="index.html"><i class="fas fa-house"></i> Accueil</a>
+            <a href="evenements.html"><i class="fas fa-calendar"></i> Événements</a>
+            <a href="apropos.html" class="active"><i class="fas fa-circle-info"></i> À propos</a>
+            <a href="galerie.html"><i class="fas fa-images"></i> Galerie</a>
+            <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="login.html" class="account">Mon espace <i class="fas fa-chevron-down"></i></a>
+        </nav>
+    </header>
+    <main id="mcontact">
+      <section id="contact1" class="sec" >
+          
+        <h1 id="titre-contact">Contactez-nous</h1>
+        <p id="intro-contact">
+          Une question ? Une suggestion ?<br id="saut-intro" />Nous sommes là
+          pour vous !
+        </p>
+        <ul id="liste-ul">
+          <li id="tlfimg" class="ligne">
+            <img src="téléphone.jpeg" width="50px" height="50px" />
+          </li>
+          <span id="tlf">+216 71 123 456</span>
+        </ul>
+        <ul>
+          <li id="emailimg" class="ligne">
+            <img src="email.jpeg" width="50px" height="50px" />
+          </li>
+          <span id="email">contact@campushub.tn</span>
+        </ul>
+        <ul>
+          <li id="localimg" class="ligne">
+            <img src="localisation.jpeg" width="50px" height="50px" />
+          </li>
+          <span id="local">Campus Universitaire, Tunis</span>
+        </ul>
+       <center><img src="Fille.jpeg" width="200px" height="200px" /></center>
+      </section>
+      <section id="section-formulaire" class="sec">
+        <form id="formulaire-contact" action="#" method="post">
+          <fieldset>
+            <legend>
+              <h4 id="titre-formulaire">Formulaire de Contact</h4>
+            </legend>
+            <label>Nom</label> <br/><input
+              type="text"
+              placeholder="Votre nom"
+            />
+            <br /><br>
+            <label>Prénom</label> <br /><input
+              type="text"
+              placeholder="Votre prénom"
+            />
+            <br /><br>
+            <label>Email</label> <br /><input
+            type="email"
+            placeholder="Votre email"
+          />
+          <br /><br>
+            <label>Message</label> <br /><textarea
+              name="text"
+              id="txtmsg"
+              cols="30"
+              rows="5"
+            ></textarea>
+            <button type="submit" id="btn-envoyer">
+              <span id="texte-envoyer">Envoyer le message</span>
+            </button>
+          </fieldset>
+        </form>
+      </section>
+<br>
+<div>
+        <h2 id="titre-demandes">Vos demandes:</h2>
+        <table border="1" id="tableau-demandes">
+          <tr id="entete">
+            <th id="th-numero">#</th>
+            <th id="th-nom">Nom</th>
+            <th id="th-email">Email</th>
+            <th id="th-message">Message</th>
+            <th id="th-date">Date</th>
+          </tr>
+        </table>
+</div>
+    </main>
+  </body>
+</html>
+
