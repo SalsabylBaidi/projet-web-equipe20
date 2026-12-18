@@ -426,9 +426,10 @@ body {
     padding: 6px ;
   }
 #contact1{
-    background-image:url(bgc.jpeg);
     margin-left: auto;
     margin-left: 50px;
+    background-image:url("../images/bgc.jpeg");
+
     
 }
 
@@ -438,7 +439,7 @@ body {
     border: none;
     border-radius: 18px;
     padding: 26px; 
-    background-image:url(bgc.jpeg);
+    background-image:url("../images/bgc.jpeg");
     margin-left: auto;
     margin-left:70px;
     width:700px;
@@ -491,7 +492,7 @@ input{
     padding: 28px 26px;
     box-shadow: 0 12px 35px rgba(76, 29, 149, 0.08);
     border: 1px solid #f1f0ff;
-   background-image:url(bgc.jpeg);
+   background-image:url("../images/bgc.jpeg");
 
 }
 #btn-envoyer {
