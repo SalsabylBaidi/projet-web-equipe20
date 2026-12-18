@@ -400,7 +400,129 @@ html, body {
         grid-template-columns: 1fr;
     }
 
-    .team-members {
+.team-members {
         gap: 15px;
     }
 }
+/* contact*/
+body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background: linear-gradient(#EFE9FC 0%, #F8F6FE 100%);
+}
+#imghead{
+    width:1700px;
+}
+#mcontact{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.25fr;
+    gap:100px;
+
+}
+#contact1 ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 6px ;
+  }
+#contact1{
+    background-image:url(bgc.jpeg);
+    margin-left: auto;
+    margin-left: 50px;
+    
+}
+
+
+.sec{
+    background: #fff;
+    border: none;
+    border-radius: 18px;
+    padding: 26px; 
+    background-image:url(bgc.jpeg);
+    margin-left: auto;
+    margin-left:70px;
+    width:700px;
+    margin-top:20px;
+ 
+ 
+}
+
+#titre-contact {
+     font-size: 28px; 
+     font-weight: 800; 
+     margin-bottom: 10px;
+ }
+#intro-contact { 
+    font-size: 15px; 
+    line-height: 1.5; 
+    margin-bottom: 24px; 
+}
+#liste-ul { 
+    list-style: none; 
+    display: grid; 
+    gap: 16px; 
+    margin-bottom: 18px; 
+}
+fieldset{
+    width: 600px;
+    height:500px;
+    color: #5B3FC0;
+}
+#titre-formulaire { 
+    font-size: 18px; 
+    font-weight: 700;
+    margin-bottom: 18px; 
+
+}
+label{
+    font-weight: bold;
+    font-family:serif;
+    margin-left: 20px;
+}
+input{
+    margin-left: 30px;
+    border-radius:30px;
+    height: 30px;
+    width:250px;
+}
+#section-formulaire {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 28px 26px;
+    box-shadow: 0 12px 35px rgba(76, 29, 149, 0.08);
+    border: 1px solid #f1f0ff;
+   background-image:url(bgc.jpeg);
+
+}
+#btn-envoyer {
+    width: 100%; 
+    margin-top:20px;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+     gap: 10px;
+    color:white;
+    background-color:#5B3FC0; 
+    padding: 13px; 
+    border-radius: 12px; 
+    font: inherit; 
+    font-size: 15px; 
+    font-weight: 600;
+}
+#tableau-demandes { 
+    width: 100%; 
+    border-collapse: collapse; font-size: 13px; }
+#tableau-demandes td { 
+    padding: 13px 8px; 
+    border-bottom: 1px solid ; 
+}
+#tableau-demandes th {
+    text-align: left; 
+    padding: 11px 8px; 
+    font-weight: 700; 
+    border-bottom: 1px solid ;
+  }
+#txtmsg{
+    margin-left: 30px;
+
+  }
