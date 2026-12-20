@@ -1,40 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - CampusHub</title>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Login - CampusHub</title>
 
-    <!--importer la police Poppins pour rendre le texte plus moderne-->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <!--importer la police Poppins pour rendre le texte plus moderne-->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 
-    <!--Permet d'utiliser des icones-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <!--Permet d'utiliser des icones-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-    
-    <!-- NAVIGATION -->
-    <header>
-        <div class="logo">
+        <link rel="stylesheet" href="css/style.css" />
+
+    </head>
+    <body>
+
+        <!-- NAVIGATION -->
+        <header>
+            <div class="logo">
             <!--affiche l'icone du chapeau universitaire-->
-            <i class="fas fa-graduation-cap"></i>
-            CampusHub
-        </div>
+            <i class="fas fa-graduation-cap"></i>CampusHub
+            </div>
 
         <nav>
             <a href="index.html"><i class="fas fa-house"></i> Accueil</a>
             <a href="services.html"><i class="fas fa-rocket"></i> Événements</a>
             <a href="calendrier.html"><i class="fas fa-calendar"></i> Calendrier</a>
-            <a href="apropos.html" ><i class="fas fa-circle-info"></i> À propos</a>
+            <a href="apropos.html"><i class="fas fa-circle-info"></i> À propos</a>
             <a href="galerie.html"><i class="fas fa-images"></i> Galerie</a>
             <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
-            <a href="#"><i class="fas fa-search"></i></a>
-            <a href="login.html" class="account">Mon espace <i class="fas fa-chevron-down"></i></a>
+            <a href="login.html" class="account">Mon espace</a>
         </nav>
-    </header>
+        </header>
     <!-------------------------------------------------------------------------------------------------------->
-</body>
+
+        <main class="conteneur-global">
+            
+            <!-- PARTIE GAUCHE -->
+            <section class="conteneur-photo">
+                <img src="images/login.png" alt="Étudiants devant CampusHub" />
+            </section>
+
+            <!-- PARTIE DROITE -->
+            <section class="conteneur-form">
+                <div class="form-contenu">
+
+                    <div class="login-logo">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h1>Bon retour 👋</h1>
+                    <p class="soustitre">
+                        Connectez-vous à votre compte<br />
+                        pour accéder à CampusHub et réserver votre place
+                    </p>
+
+                    <form id="login-Form" action="" method="get">
+                        <!-- NOM ET PRENOM -->
+                        <div class="label-input">
+                            <label for="nomprenom">Nom et Prénom</label>
+
+                            <div class="icone-input">
+                                <i class="fas fa-user"></i>
+                                <input type="text" name="nomprenom" id="nomprenom" placeholder="Ahmed Ben Ali" required/>
+                            </div>
+                        </div>
+
+                        <!-- EMAIL -->
+                        <div class="label-input">
+                            <label for="email">Adresse e-mail</label>
+
+                            <div class="icone-input">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email" name="email" id="email" placeholder="nomprenom@univ.tn" required/>
+                            </div>
+                        </div>
+
+                        <!-- MOT DE PASSE -->
+                        <div class="label-input">
+                            <label for="mdp">Mot de passe</label>
+
+                            <div class="icone-input">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="mdp" name="mdp" id="mdp" placeholder="Votre mot de passe" required/>
+                                <i class="fa-regular fa-eye password-eye" id="togglePassword"></i>
+                            </div>
+                        </div>
+
+                        <!-- TELEPHONE -->
+                        <div class="label-input">
+                            <label for="tel">Numéro de téléphone </label>
+
+                                <div class="icone-input">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="text" name="tel" id="tel" placeholder="XX XXX XXX"/>
+                            </div>
+                        </div>
+
+                        <!-- SEPARATEUR -->
+                        <div class="separateur">
+                            <span></span>
+                            <p>Sélectionner un événemment</p>
+                            <span></span>
+                        </div>
+
+                        <!-- SELECT -->
+                        <div class="label-input">
+                        <label for="even"> Choisir un événemment  </label>
+                            <select name="select-even" id="select-even" required>
+                                <option value="Séléctionner un événnement" disabled selected>Séléctionner un événnement</option>
+                                <option value="ESEN">ESEN</option>
+                                <option value="ISCAE">ISCAE</option>
+                                <option value="ISAAM">ISAAM</option>
+                                <option value="ESC">ESC</option>
+                                <option value="ENSI">ENSI</option>  
+                            </select>
+                        </div>
+
+                        <!-- BOUTON -->
+                        <input type="submit" value ="Confirmer ma réservation" class="reserver-confirm"></input>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+            <!--FOOTER-->
+    <footer>
+        <p><strong>CampusHub</strong> — Site web clubs, événements, hackathons et formations</p>
+        <p>
+            <a href="mailto:contact@campushub.tn">contact@campushub.tn</a> |
+            <a href="tel:+21671000000">+216 71 000 000</a> |
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
+    </footer>
+    </body>
 </html>

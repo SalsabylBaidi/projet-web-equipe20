@@ -10,9 +10,10 @@
 
     <!--Permet d'utiliser des icones-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body id="decouverte">
     <!-- NAVIGATION -->
     <header>
         <div class="logo">
@@ -28,28 +29,56 @@
             <a href="apropos.html" ><i class="fas fa-circle-info"></i> À propos</a>
             <a href="galerie.html" class="active"><i class="fas fa-images"></i> Galerie</a>
             <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
-            <a href="#"><i class="fas fa-search"></i></a>
-            <a href="login.html" class="account">Mon espace <i class="fas fa-chevron-down"></i></a>
+            <a href="login.html" class="account">Mon espace</a>
         </nav>
     </header>
     <!-------------------------------------------------------------------------------------------------------->
-    <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-    <body id="decouverte">
+    <!--Le Bienvenue -->
         <section class="hero2">
             <div class="content">
                 <h1>Bienvenue sur CampusHub</h1>
                 <p>Ensemble, vivons une université plus connectée !</p>
-                <a href="galerie.html">Découvrir nos moments</a>
+                <a href="#gal">Découvrir nos moments</a>
             </div>
         </section>
+<!----------------------------------------------------------------------------------------------------------->
+
+
+<!--GALERIE-->
+<main class="gallerie-globale">
+    <!-- En-tête de la galerie -->
+    <section class="entete">
+        <div>
+            <h1 id="gal">Notre Galerie</h1>
+            <p>Revivez les meilleurs moments de nos événements</p>
+        </div>
+
+        <div class="gallerie-dec">
+            <i class="fa-solid fa-camera"></i>
+        </div>
+    </section>
+
+
+
+    <!-- Galerie des images -->
+    <section class="gallerie-image">
+            <img src="images/galerie1.jpg" alt="Conférence universitaire" class="gallerie-item">
+            <img src="images/galerie2.jpg" alt="Hackathon étudiant" class="gallerie-item">
+            <img src="images/galerie3.jpg" alt="Formation technologique" class="gallerie-item">
+            <img src="images/galerie4.jpg" alt="Activité universitaire" class="gallerie-item">
+            <img src="images/galerie5.jpg" alt="Équipe de participants" class="gallerie-item">        
+            <img src="images/galerie6.jpg" alt="Rencontre universitaire" class="gallerie-item">
+    </section>
+</main>
+        <!--FOOTER-->
+        <footer>
+            <p><strong>CampusHub</strong> — Site web clubs, événements, hackathons et formations</p>
+            <p>
+                <a href="mailto:contact@campushub.tn">contact@campushub.tn</a> |
+                <a href="tel:+21671000000">+216 71 000 000</a> |
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+        </footer>
     </body>
 </html>
 </body>

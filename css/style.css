@@ -16,6 +16,8 @@ body {
     font-family: 'Poppins', sans-serif;
     background: #f5f0ff;
     color: #21164c;
+    /*pour éviter qu'il soit caché derrière la navbar*/
+    padding-top: 75px;
 }
 
 /* --------------------------------------------------------------NAVBAR--------------------------------------------------------------------------------------------- */
@@ -27,6 +29,12 @@ header {
     align-items: center;
     box-shadow: 0 3px 15px rgba(80, 50, 130, 0.08);
     border-radius: 0 0 18px 18px;
+    /*navbar reste toujours visible en haut de la page*/
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
 }
 
 .logo {
@@ -58,7 +66,6 @@ nav a:hover,
 nav a.active {
     color: #8b61e8;
 }
-
 .account {
     background: #7042c5;
     color: white;
@@ -527,7 +534,7 @@ input{
 
 }
 
-
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
 /* -----------------------------------------------------------------------CALENDRIER ---------------------------------------------------------------------------------------------------------------*/
 
 .intro {
@@ -783,3 +790,332 @@ input{
         width: 250px;
     }
 }
+/*-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*-----------------------------------------------------------------------------------------galerie--------------------------------------------------------------------------------*/
+
+/* GALERIE */
+
+.gallerie-globale {
+    padding: 35px 5%;
+    background: #f5f0ff;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: #21164c;
+    border-radius: 20px;
+}
+
+/* EN-TÊTE */
+
+.entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.entete h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #21164c;
+    margin-bottom: 5px;
+}
+
+.entete p {
+    font-size: 15px;
+    color: #51466e;
+}
+
+.gallerie-dec {
+    width: 85px;
+    height: 75px;
+    background: #e5d9ff;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(-8deg);
+}
+
+.gallerie-dec i {
+    font-size: 42px;
+    color: #6735bd;
+}
+
+
+/* GRILLE DES IMAGES */
+
+.gallerie-image {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallerie-item {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(40, 20, 80, 0.10);
+    cursor: pointer;
+}
+
+.gallerie-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gallerie-item:hover img {
+    transform: scale(1.07);
+}
+
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+/*---------------------------------------------------------------LOGIN----------------------------------------------------------------------------------------------------------------------------------*/
+
+/* MAIN */
+
+.conteneur-global {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    width: 100%;
+    max-width: 1100px;
+    min-height: 580px;
+    margin: 35px auto;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;/*cache ce qui dépasse du conteneur */
+    box-shadow: 0 8px 30px rgba(65, 35, 120, 0.12);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* PARTIE GAUCHE */
+
+.conteneur-photo {
+    background: #e8dcff;
+    overflow: hidden;
+}
+
+.conteneur-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;/*remplir le bloc sans déformer l'image*/
+}
+
+/* PARTIE DROITE */
+
+.conteneur-form {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background: #ffffff;
+}
+
+.form-contenu {
+    width: 100%;
+    max-width: 410px;
+}
+
+/* LOGO */
+
+.login-logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.login-logo i {
+    font-size: 35px;
+    color: #5924b8;
+}
+
+/* TITRES */
+
+.form-contenu h1 {
+    text-align: center;
+    font-size: 27px;
+    font-weight: 700;
+    color: #17132d;
+    margin-bottom: 8px;
+}
+
+.soustitre {
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;/*espacement entre les lignes du texte*/
+    color: #777184;
+    margin-bottom: 25px;
+}
+
+/* CHAMPS */
+
+.label-input {
+    margin-bottom: 18px;
+}
+
+.label-input label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #252039;
+    margin-bottom: 8px;
+}
+
+.icone-input {
+    height: 45px;
+    border: 1px solid #e4e0eb;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    gap: 10px;
+    transition: 0.3s;/*les changements apparaissent progressivement*/
+}
+
+.icone-input:focus {
+    border-color: #7438ce;
+    box-shadow: 0 0 0 3px rgba(116, 56, 206, 0.09);
+}
+
+.icone-input i {
+    color: #696275;
+    font-size: 14px;
+}
+
+.icone-input input {
+    width: 100%;
+    border: none;
+    outline: none;/* supprimer le contour*/
+    font-family: inherit;/*herite la police du parent*/
+    font-size: 12px;
+    color: #29233b;
+    background: transparent;
+}
+
+.icone-input input::placeholder {
+    color: #a7a1b1;
+}
+
+.password-eye {
+    cursor: pointer;
+}
+
+/* SEPARATEUR */
+
+.separateur {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.separateur span {
+    height: 1px;
+    background: #e8e4ee;
+    flex: 1;/*permet aux 2 lignes de prendre l'espace disponible*/
+}
+
+.separateur p {
+    font-size: 12px;
+    color: #9992a4;
+}
+
+/* SELECT - Choix de l'événement */
+select {
+    width: 100%;
+    padding: 14px 45px 14px 18px;
+    border: 1.5px solid #e3d9f5;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: #34205f;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    outline: none;
+
+    /* Flèche personnalisée */
+    /*supprime l'apparence native du fleche*/
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    /*ajouter une flèche personnalisée*/
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23652bbd' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 18px;
+
+    transition: all 0.3s ease;
+}
+
+/* Au survol */
+select:hover {
+    border-color: #8b5bd6;
+    background-color: #faf8ff;
+}
+
+/* Lorsqu'on clique */
+select:focus {
+    border-color: #7135c5;
+    box-shadow: 0 0 0 4px rgba(113, 53, 197, 0.12);
+}
+
+/* Options */
+select option {
+    padding: 12px;
+    background-color: white;
+    color: #34205f;
+    font-size: 14px;
+}
+
+/* boutton confirmer reservation */
+
+.reserver-confirm {
+    width: 100%;
+    height: 45px;
+    background: linear-gradient(90deg, #7132ce, #5420a8);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(92, 38, 175, 0.2);
+    transition: 0.3s;
+    margin-top: 40px;
+    margin-left: 10px;
+}
+
+.reserver-confirm:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(92, 38, 175, 0.3);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .login-container {
+        width: 92%;
+        min-height: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .login-illustration {
+        display: none;
+    }
+
+    .login-form-section {
+        width: 100%;
+        padding: 35px 22px;
+    }
+
+    .social-login {
+        flex-direction: column;
+    }
+
+}
+/*----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
